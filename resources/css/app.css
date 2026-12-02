@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+@import '@panelume/ui/src/theme/tokens.css';
+
+@source '../**/*.blade.php';
+@source '../**/*.js';
