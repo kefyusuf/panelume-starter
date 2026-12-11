@@ -2,7 +2,7 @@
 
 A Laravel 12 starter with Panelume installation hooks. The local distribution smoke checks the Composer bootstrap, guest login page and frontend build. Public registry installation is tracked separately.
 
-Once the starter and its core/UI dependencies are available in their public registries:
+Install the Starter from Packagist and build its frontend from npm:
 
 ```bash
 composer create-project panelume/starter my-panel
