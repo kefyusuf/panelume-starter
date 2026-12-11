@@ -1,19 +1,18 @@
 # Panelume Starter App
 
-A Laravel 12 starter with Panelume installation hooks. The local distribution smoke checks the Composer bootstrap, guest login page and frontend build. Public registry installation is tracked separately.
+A Laravel 12 starter with a preconfigured Panelume admin panel and example Posts and Orders workflows.
 
 Install the Starter from Packagist and build its frontend from npm:
 
 ```bash
-composer create-project panelume/starter my-panel
+composer create-project panelume/starter my-panel 2.0.1
 cd my-panel
-npm install && npm run build
-php artisan serve --no-reload
+npm install
+npm run build
+php artisan serve --host=127.0.0.1 --port=8000 --no-reload
 ```
 
-Visit **http://localhost:8000/admin/login**. Installation creates no user account. Create users through trusted application provisioning and configure panel admission before verifying authenticated workflows.
-
-For a disposable local development database only, the existing `php artisan db:seed` example creates `admin@example.com` with password `password`. Do not use those credentials in a deployed application. This seed is not run by Composer and does not grant panel access.
+Open [the login page](http://127.0.0.1:8000/admin/login). Follow the [installation guide](docs/installation.md) to create and admit your first administrator or populate a disposable demo database.
 
 ## Administrator admission
 
@@ -76,8 +75,12 @@ This starter qualifies an authenticated web/session panel. A headless consumer r
 
 ## Requirements
 
-- PHP 8.3+
+- PHP 8.3+ with PDO SQLite for the default local database
 - Composer 2.x
 - Node.js 20.19+ in the 20.x line, or 22.12+
+
+## Support
+
+Open a [public issue](https://github.com/kefyusuf/panelume-starter/issues/new) for Starter installation questions and bug reports. Report vulnerabilities through [GitHub private vulnerability reporting](https://github.com/kefyusuf/panelume-starter/security/advisories/new).
 
 See [LICENSE](LICENSE).
