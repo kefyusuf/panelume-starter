@@ -5,7 +5,7 @@ A Laravel 12 starter with a preconfigured Panelume admin panel and example Posts
 Install the Starter from Packagist and build its frontend from npm:
 
 ```bash
-composer create-project panelume/starter my-panel 2.0.1
+composer create-project panelume/starter my-panel 2.0.3
 cd my-panel
 npm install
 npm run build
