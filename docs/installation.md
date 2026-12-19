@@ -1,6 +1,6 @@
 # Install Panelume Starter
 
-The [Packagist Starter 2.0.1](https://packagist.org/packages/panelume/starter#v2.0.1) uses Laravel 12 and a local SQLite database. Use PHP 8.3 or later with PDO SQLite, Composer 2, and Node.js 20.19 or later in the 20.x line or 22.12 or later. The verified public build resolved Core 2.0.1 and [Panelume UI 4.0.0](https://www.npmjs.com/package/@panelume/ui/v/4.0.0).
+The [Packagist Starter 2.0.3](https://packagist.org/packages/panelume/starter#v2.0.3) uses Laravel 12 and a local SQLite database. Use PHP 8.3 or later with PDO SQLite, Composer 2, and Node.js 20.19 or later in the 20.x line or 22.12 or later. The verified public build resolved [Core 2.0.3](https://packagist.org/packages/panelume/panelume#v2.0.3) and [Panelume UI 4.0.0](https://www.npmjs.com/package/@panelume/ui/v/4.0.0).
 
 Follow the [README quick start](../README.md) to install the package, build assets, and run the local server. Composer configures the application and migrates SQLite without creating a user account.
 
